@@ -76,8 +76,7 @@ model=CNNClassifier()
 if t.cuda.is_available():
   device=t.device("cuda")
   model.to(device)
-print("Name: DEVESH S")
-print("Reg.no: 212223230041")
+
 summary(model,input_size=(1,28,28))
 criterion=nn.CrossEntropyLoss()
 optimizer=optim.Adam(model.parameters(),lr=0.001)
